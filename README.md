@@ -1,50 +1,69 @@
 # Python Projects 🐍
 
-Welcome to my Python Projects repository!
+Welcome to my **Python Projects** repository!
 
-This repository contains projects that I build while learning and improving my Python programming skills. Each project is an opportunity to apply concepts, improve problem-solving abilities, and gain practical development experience.
+This repository contains projects that I build while learning Python and improving my programming skills. Each project helps me apply concepts, develop problem-solving abilities, and gain practical experience.
 
 ## 📂 Projects
 
-### 1. Advanced Calculator
+### 1. Advanced Calculator 🧮
 
 A command-line calculator built using Python that supports basic and advanced mathematical operations.
 
-**Version 1 – Procedural Programming** (Completed)
-
-- Addition, subtraction, multiplication and division.
+**Features:**
+- Basic arithmetic operations.
 - Floor division and modulus.
 - Exponentiation.
 - Square root and factorial.
-- Input validation and exception handling.
 - Calculation history.
+- Input validation and exception handling.
 - Unit testing using Pytest.
 
-**Version 2 – Object-Oriented Programming** (Coming Soon)
+**Available Versions:**
 
-The calculator will be redesigned using object-oriented programming concepts.
+| Version | Approach | Status |
+|---|---|---|
+| Version 1 | Procedural Programming | Completed |
+| Version 2 | Object-Oriented Programming | Completed |
+
+**Concepts Practiced:**
+- Functions and Modules
+- Classes and Objects
+- Encapsulation
+- Exception Handling
+- Unit Testing
+
+[Explore Advanced Calculator](./Advanced-Calculator/)
 
 ## 🛠️ Technologies & Tools
 
 - Python
-- Git & GitHub
-- VS Code
 - Pytest
+- Git
+- GitHub
+- VS Code
 
 ## 🎯 Repository Goals
 
 - Strengthen Python programming fundamentals.
-- Learn to write clean, modular and reusable code.
-- Understand different programming approaches.
+- Learn and implement different programming concepts.
 - Build practical projects.
-- Improve debugging and problem-solving skills.
+- Write clean, modular, and reusable code.
+- Improve problem-solving and debugging skills.
+- Understand software development practices.
 
-## 📌 Progress
+## 📈 Learning Journey
 
 This repository is continuously updated as I learn new concepts and build more projects.
 
-More projects coming soon!
+Each project represents a step forward in my programming journey.
+
+## 👨‍💻 Author
+
+**GitHub:** [KhanCodes02](https://github.com/KhanCodes02)
 
 ---
 
-**Thanks for visiting!**
+⭐ If you find this repository useful, feel free to explore the projects!
+
+**More projects coming soon!**

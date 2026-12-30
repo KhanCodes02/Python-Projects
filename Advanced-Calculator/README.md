@@ -1,65 +1,136 @@
-# Advanced Calculator
+# Advanced Calculator 🧮
 
-A Python-based calculator project developed to practise and demonstrate Python programming concepts through practical implementation.
+A command-line Advanced Calculator built using Python. This project was developed to practice Python programming concepts, modular programming, exception handling, and unit testing.
 
-This repository contains two implementations of an Advanced Calculator:
+The project contains two implementations of the same calculator:
 
-- **Version 1 – Procedural Programming:** Built using functions and modules.
-- **Version 2 – Object-Oriented Programming:** Planned implementation using OOP concepts.
+- **Version 1 – Procedural Programming**
+- **Version 2 – Object-Oriented Programming**
+
+## Features
+
+The calculator supports the following operations:
+
+### Basic Operations
+- Addition
+- Subtraction
+- Multiplication
+- Division
+
+### Advanced Operations
+- Floor Division
+- Modulus
+- Exponentiation
+- Square Root
+- Factorial
+
+### Additional Features
+- Calculation history
+- View previous calculations
+- Clear calculation history
+- Input validation
+- Exception handling
+- Unit testing using Pytest
 
 ## Project Structure
 
 ```text
 Advanced-Calculator/
 │
-├── README.md
-├── .gitignore
-│
 ├── version-1-procedural/
-│   ├── README.md
 │   ├── main.py
 │   ├── calculator.py
 │   ├── history.py
 │   └── test_calculator.py
 │
 └── version-2-oop/
+    ├── main.py
+    ├── calculator.py
+    ├── history.py
+    ├── README.md
+    └── tests/
+        └── test_calculator.py
 ```
 
 ## Versions
 
 ### Version 1 – Procedural Programming
 
-The first version uses a procedural approach and is divided into separate modules for better code organization.
+The first version was developed using the procedural programming approach.
 
-**Features:**
-- Basic mathematical operations.
-- Advanced mathematical operations.
-- Input validation and exception handling.
-- Session-based calculation history.
-- Unit testing using Pytest.
-
-[View Version 1](./version-1-procedural/)
+**Key concepts:**
+- Functions
+- Modules
+- Input validation
+- Exception handling
+- Calculation history
+- Unit testing
 
 ### Version 2 – Object-Oriented Programming
 
-The second version will rebuild the calculator using Object-Oriented Programming concepts.
+The second version is a redesigned implementation using Object-Oriented Programming.
 
-**Planned concepts:**
-- Classes and objects.
-- Encapsulation.
-- Abstraction.
-- Inheritance and polymorphism.
+**Key concepts:**
+- Classes and Objects
+- Methods
+- Encapsulation
+- Modular programming
+- Exception handling
+- Unit testing
 
 ## Technologies Used
 
 - Python
-- Git and GitHub
 - Pytest
+- Git
+- GitHub
+- VS Code
 
-## Purpose
+## How to Run
 
-The purpose of this project is to improve Python programming skills, understand different programming approaches, and gain practical experience in writing modular, maintainable, and testable code.
+Choose the version you want to run.
+
+**For Version 1:**
+
+```bash
+cd version-1-procedural
+python main.py
+```
+
+**For Version 2:**
+
+```bash
+cd version-2-oop
+python main.py
+```
+
+## Running Tests
+
+Install Pytest:
+
+```bash
+pip install pytest
+```
+
+Run the tests from the respective version folder:
+
+```bash
+pytest -v
+```
+
+## Project Goals
+
+- Strengthen Python programming fundamentals.
+- Understand procedural and object-oriented programming.
+- Practice writing modular and reusable code.
+- Improve exception handling and debugging skills.
+- Learn software testing using Pytest.
+- Understand how to organize and maintain a Python project.
+
+## Author
+
+**GitHub:** [KhanCodes02](https://github.com/KhanCodes02)
 
 ---
 
-**Author:** [KhanCodes02](https://github.com/KhanCodes02)
+*This project is part of my Python learning journey. More improvements and projects coming soon!*
